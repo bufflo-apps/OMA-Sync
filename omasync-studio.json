@@ -1,0 +1,44 @@
+{
+  "apps": [
+    {
+      "alarm_seen_version": "",
+      "design": "FreeFileSync-style core only for local folders (NFS-mounted folder included, plain file copies, no DB on the share), separate from Commander Rclone remote compare. Saved sync pair bar, left/right folder panes with swap, direction segmented (Left->Right / Right->Left / Both ways newest wins), delete propagation switch default OFF, Compare + Sync buttons, 5 summary cards (same/left only/right only/different/conflict count+size), filter tabs + search list with planned action per row, sync preview modal with copy list and a separate delete list gated by its own checkbox, progress window with overall+current-file bars and cancel, result window. Pastel caramel two-folder swap-arrows icon (no face-like elements), Cafe Caramel default, 10 themes, English default/Korean saved, name in title bar only, File/Edit/Tools/Help menu, version in footer.",
+      "features": [
+        "Compare (button only): recursive path+size+mtime (2s window), same/left-only/right-only/different/conflict counts, sizes and lists, hidden included, symlinks skipped+counted, empty folders compared",
+        "Direction: Left->Right, Right->Left, Both ways (newest wins); changing folders/options after compare marks preview stale and disables Sync until re-compare",
+        "Preview before sync: Sync runs exactly the previewed plan; nothing automatic, no scheduling",
+        "Conflicts skipped by default, never overwritten: both sides changed since last sync (per-pair last-sync baseline in ~/.config/omasync/state.json), destination changed in one-way mode, file/folder type mismatch, same-time different-size on first two-way sync",
+        "Deletions off by default: propagate-deletions switch (default off) only plans deletions, preview shows delete list separately, Sync disabled until delete-list checkbox ticked, permanent delete warned",
+        "Saved sync pairs (bookmarks): name + both folders + direction + delete switch, apply fills fields, delete pair touches no files",
+        "Progress status window: overall % + current-file %, files/size done-total, speed, ETA, elapsed, cancel; temp-file + rename copies keep old destination on cancel, permissions/mtime preserved; completion/failure result window + toast",
+        "Same-folder / inside-itself refused, 500k item cap",
+        "Pastel caramel icon/theme, 10 themes, EN default/KO saved"
+      ],
+      "github": "",
+      "id": "omasync",
+      "kind": "desktop",
+      "last_run_method": "",
+      "latest": "v2",
+      "links": [],
+      "memo": "Bufflo 2026-12-23 2순위: FreeFileSync 대용 핵심만, 로컬 폴더끼리/NFS 마운트 동기화. 자동 실행·예약 없음, 삭제 기본 없음+미리보기+별도 확인, 충돌 건너뛰기 기본. Xubuntu 24.04 KDE X11 first, Arch KVM next.",
+      "name": "OMA-Sync",
+      "site": "",
+      "versions": [
+        {
+          "blocked": false,
+          "date": "2026-12-23",
+          "memo": "",
+          "note": "v1 first version: left/right compare (same/left-only/right-only/different/conflict), 3 directions with both-ways newest wins, preview-then-sync, conflict skip via last-sync baseline, delete propagation default off with separate delete-list confirmation, saved sync pairs, overall+per-file progress with cancel, pastel caramel icon, studio json.",
+          "status": "최신",
+          "version": "v1"
+        },
+        {
+          "version": "v2",
+          "date": "2026-12-24",
+          "note": "Display name unified to OMA-Sync (OMA- distribution naming). No functional change."
+        }
+      ],
+      "zip_prefix": "omasync"
+    }
+  ]
+}
