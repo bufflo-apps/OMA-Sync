@@ -5,7 +5,7 @@
  "kind": "linux",
  "version": "v2",
  "display_version": "0.2.0",
- "released_at": "2026-12-24",
+ "released_at": "2026-12-25",
  "summary": "FreeFileSync-style core only for local folders (NFS-mounted folder included, plain file copies, no DB on the share), separate from Commander Rclone remote compare. Saved sync pair bar, left/right folder panes with swap, direction segmented (Left->Right / Right->Left / Both ways newest wins), delete propagation switch default OFF, Compare + Sync buttons, 5 summary cards (same/left only/right only/different/conflict count+size), filter tabs + search list with planned action per row, sync preview modal with copy list and a separate delete list gated by its own checkbox, progress window with overall+current-file bars and cancel, result window. Pastel caramel two-folder swap-arrows icon (no face-like elements), Cafe Caramel default, 10 themes, English default/Korean saved, name in title bar only, File/Edit/Tools/Help menu, version in footer.",
  "category": "데스크톱·유틸리티",
  "title_ko": "OMA-Sync",
