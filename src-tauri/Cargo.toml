@@ -1,0 +1,19 @@
+[package]
+name = "omasync"
+version = "0.3.0"
+description = "OMA-Sync - folder compare and sync with preview, conflicts skipped, deletions off by default (OneMoreApp)"
+authors = ["Bufflo"]
+edition = "2021"
+
+[lib]
+name = "omasync_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+omasync-core = { path = "../crates/omasync-core" }

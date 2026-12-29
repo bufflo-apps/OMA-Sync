@@ -1,0 +1,53 @@
+{
+  "apps": [
+    {
+      "alarm_seen_version": "",
+      "design": "FreeFileSync-style local folder sync (NFS-mounted folder included, no remote sync, no DB on share). Saved pairs with options/watch/schedule, left/right panes, direction + sync modes (standard/mirror/update/move/custom), filter/compare/copy/delete-backup/conflict/auto option tabs, per-file selection, conflict per-file resolution with preview, concurrent copies with per-file graph/speed/ETA rows, trash/version backup, hash compare/verify, history/export, watch/schedule/CLI. Cafe Caramel default, 10 themes, EN/KO, version in footer.",
+      "features": [
+        "Compare: path+size+mtime with configurable tolerance, optional SHA-256 hash compare with cache, permission compare, symlink skip/follow/copy-link, case-only clash detection, parallel scan of both sides",
+        "Filters per pair: exclude/include patterns, exclude folders, min/max size, recent-days, hidden on/off, excluded count+size preview",
+        "Per-file selection: checkbox, shift range, select all/none/invert, sort name/size/date/status, tree indent, virtual list, right-click open/reveal/copy path/add exclude, recent folders",
+        "Sync modes: standard, mirror, update (newer only), move, custom per category; directions left/right/both newest wins; preview first, stale guard",
+        "Conflicts: rule skip/left/right/newest/largest/keep-both plus per-file choice and side-by-side text/hash preview; keep-both writes dated copies on both sides",
+        "Deletions off by default; delete propagation with separate preview list; deletion goes to trash (default), version folder, or permanent; delete count/bytes threshold stops until confirmed",
+        "Version backup before overwrite (.omasync-versions, keep N), hash verify after copy, re-compare verify-after, retry failed once + retry button",
+        "Concurrent copies 1/2/4/8/16 with per-file row graph/%/speed/ETA/elapsed + overall, speed limit, resume interrupted copies, hardlink option, cancel",
+        "Auto: folder watch polling, schedule every N minutes / daily HH:MM (auto-sync pairs only, automatic runs never permanently delete), autostart toggle, desktop notification, sync all pairs",
+        "CLI: --list-pairs, --pair NAME --compare/--sync, --left/--right --direction, --delete/--hash/--concurrency",
+        "History records with per-file results, sync log, export compare/history CSV/JSON/HTML to Downloads",
+        "Saved pairs store folders+direction+all options+watch/schedule+last run; old state.json loads with defaults",
+        "10 themes, EN default/KO saved, omasync-v3 footer"
+      ],
+      "github": "",
+      "id": "omasync",
+      "kind": "desktop",
+      "last_run_method": "",
+      "latest": "v3",
+      "links": [],
+      "memo": "2026-12-28 v3: 원격 동기화 제외 나머지 전부 반영 (필터·선택·휴지통/버전·해시·동시 복사·충돌 해결·감시/예약/명령줄·기록/내보내기).",
+      "name": "OMA-Sync",
+      "site": "",
+      "versions": [
+        {
+          "blocked": false,
+          "date": "2026-12-23",
+          "memo": "",
+          "note": "v1 first version: left/right compare (same/left-only/right-only/different/conflict), 3 directions with both-ways newest wins, preview-then-sync, conflict skip via last-sync baseline, delete propagation default off with separate delete-list confirmation, saved sync pairs, overall+per-file progress with cancel, pastel caramel icon, studio json.",
+          "version": "v1"
+        },
+        {
+          "version": "v2",
+          "date": "2026-12-24",
+          "note": "Display name unified to OMA-Sync (OMA- distribution naming). No functional change."
+        },
+        {
+          "version": "v3",
+          "date": "2026-12-28",
+          "note": "All non-remote improvements: filters, per-file selection, trash/version backup, SHA-256 hash compare+verify+cache, concurrent copies 1-16 with per-file graph/speed/ETA, conflict rules+per-file resolution+preview, mirror/update/move/custom modes, watch/schedule/CLI/autostart/notify, history+CSV/JSON/HTML export, sort/tree/virtual list/context menu/recent folders. Remote sync excluded as instructed.",
+          "status": "최신"
+        }
+      ],
+      "zip_prefix": "omasync"
+    }
+  ]
+}
